@@ -1,0 +1,32 @@
+body { font-family: serif; line-height: 1.45; margin: 0 4%; }
+body, p { orphans: 2; widows: 2; }
+h1, h2, h3, h4, .title {
+  text-align: center; font-weight: normal; line-height: 1.25;
+  page-break-after: avoid; break-after: avoid;
+}
+h1 { font-size: 1.85em; margin: 2.5em 0 1.6em; }
+h2 { margin: 3em 0 1em; font-size: 1.25em; letter-spacing: .1em; font-variant: small-caps; }
+h1 + h2 { margin-top: 0; }
+h3 { margin: 2.6em 0 .9em; font-size: 1.3em; }
+h2 + h3 { margin-top: 1em; }
+h4 { font-size: .92em; margin: 1.5em 0 .65em; letter-spacing: .07em; font-variant: small-caps; }
+p { margin: 0; text-indent: 0; }
+p + .prose { text-indent: 1.3em; }
+.break, .line + .prose, .prose + .line { margin-top: .9em; text-indent: 0; }
+h1 + p, h3 + p { margin-top: 0; }
+.line { text-align: left; padding-left: 1.55em; text-indent: -1.55em; hyphens: none; }
+.inset { padding-left: 2.8em; }
+.title { font-style: italic; font-size: .95em; margin: 0 5% 1.1em; }
+.pause { font-style: italic; text-align: right; margin: 0 8% .5em 0; }
+.name { font-size: .86em; letter-spacing: .035em; }
+.front { text-align: center; margin-top: 25%; }
+.front h1 { margin: 1em 0; font-size: 2.2em; }
+hr { border: 0; border-top: 1px solid; width: 3em; margin: 2em auto; }
+.cover { text-align: center; }
+.cover img { width: 100%; max-height: 98vh; object-fit: contain; }
+ol { list-style: none; padding-left: 0; }
+li { margin: .35em 0; }
+li ol { margin-left: 1em; }
+li span { font-variant: small-caps; font-size: 1.2em; }
+a { text-decoration: none; color: inherit; }
+.front .contents { margin-top: 4em; text-indent: 0; font-variant: small-caps; }

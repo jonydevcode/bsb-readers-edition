@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+  <title>The Holy Bible · Berean Standard Bible · Reader’s Edition</title>
+  <rect width="1000" height="1500" fill="#142e2e"/>
+  <g fill="none" stroke="#d7b879">
+    <rect x="56" y="56" width="888" height="1388" stroke-width="3"/>
+    <rect x="67" y="67" width="866" height="1366"/>
+    <path d="M350 333H650 M350 1167H650" stroke-width="2"/>
+  </g>
+  <g font-family="serif" text-anchor="middle" fill="#f6edd7">
+    <text x="500" y="247" font-size="36" letter-spacing="5">BEREAN STANDARD BIBLE</text>
+    <text x="500" y="525" font-style="italic" font-size="80">The</text>
+    <text x="500" y="687" font-size="136">Holy Bible</text>
+    <text x="500" y="1289" font-style="italic" font-size="55">Reader’s Edition</text>
+  </g>
+  <g fill="#d7b879" transform="translate(500 1050)">
+    <path d="M-3 0V-210H3V0Z M0-190Q-32-234 0-282Q32-234 0-190"/>
+    <path id="leaf" d="M0-44Q-85-55-105-134Q-28-120 0-44 M0-117Q-69-131-80-200Q-17-177 0-117"/>
+    <path transform="scale(-1 1)" d="M0-44Q-85-55-105-134Q-28-120 0-44 M0-117Q-69-131-80-200Q-17-177 0-117"/>
+  </g>
+</svg>
